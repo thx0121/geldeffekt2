@@ -1,0 +1,23 @@
+GeldEffekt fuer Minecraft 26.3 (Fabric) - laeuft im NoRisk-Client-Profil "NRC 26.3"
+
+IM NORISK CLIENT
+1. Launcher oeffnen, im Profil "NRC 26.3" auf "Mods" gehen.
+2. Fabric API fuer 26.3 aus Modrinth installieren (der Launcher sucht sie selbst).
+3. Die Datei geldeffekt.jar DORT ablegen, dann das Profil starten.
+   Achtung: Jedes NoRisk-Profil hat seinen eigenen Mods-Ordner.
+
+JAR BAUEN, FALLS DU SIE NOCH NICHT HAST
+GitHub: ZIP entpacken, neues Repository anlegen, Inhalt hochladen, auch .github.
+Dann unter "Actions" den fertigen Lauf anklicken und das Ergebnis herunterladen.
+IntelliJ: JDK 25, Ordner oeffnen, Gradle-Task "build", Ergebnis in build/libs.
+
+TESTEN
+/geldtest 5-3 heisst: Stufe 5 (700.000 $), Muster 3 von 10.
+Jede Stufe hat 10 Muster, also 1-1 ... 9-10.
+
+NACHRICHTEN ANPASSEN
+config/geldeffekt-muster.txt, danach Minecraft neu starten.
+
+WARNUNG
+Ab Stufe 5 blitzt es hell, ab Stufe 6 sehr heftig. Bei Lichtempfindlichkeit
+oder Epilepsie bitte nicht benutzen.

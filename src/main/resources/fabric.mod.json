@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "geldeffekt",
+  "version": "1.2.0",
+  "name": "GeldEffekt",
+  "description": "Animation bei Geldeingang: je mehr Geld, desto krasser. Rein visuell, alles nur bei dir.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["de.geldeffekt.GeldEffektClient"] },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

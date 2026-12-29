@@ -1,0 +1,5 @@
+# Eine Regex pro Zeile. {BETRAG} = Geldbetrag, (?<name>...) = Absender (optional).
+# Nach Aenderungen Minecraft neu starten.
+^{PREFIX}Du hast {BETRAG} von (?<name>\S{1,40}) (?:erhalten|bekommen)[.!]?$
+^{PREFIX}(?<name>\S{1,40}) hat dir {BETRAG} (?:gesendet|geschickt|gegeben|gezahlt|überwiesen)[.!]?$
+^{PREFIX}Du hast .{1,80} für {BETRAG} verkauft[.!]?$
